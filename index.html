@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Portfolio</title>
+    <meta
+      name="description"
+      content="A sleek and modern portfolio website built with HTML, CSS, and JavaScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background" aria-hidden="true">
+      <span class="blob blob-one"></span>
+      <span class="blob blob-two"></span>
+      <span class="blob blob-three"></span>
+    </div>
+
+    <header class="topbar">
+      <a href="#home" class="brand">A.</a>
+      <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Creative Developer • UI/UX Enthusiast</p>
+          <h1>Building bold digital experiences that feel effortless.</h1>
+          <p class="lead">
+            I design and build premium web experiences that blend striking visuals with smooth,
+            high-performing interfaces.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Explore Work</a>
+            <a class="btn secondary" href="#contact">Let’s Talk</a>
+          </div>
+          <div class="social-links">
+            <a href="#" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="#" target="_blank" rel="noreferrer">Dribbble</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="avatar">
+            <span>AY</span>
+          </div>
+          <h2>Available for freelance & full-time work</h2>
+          <p>
+            From concept to launch, I focus on thoughtful product design, modern frontend
+            development, and polished storytelling.
+          </p>
+          <ul>
+            <li>Modern React interfaces</li>
+            <li>Performance-first development</li>
+            <li>Pixel-perfect UI systems</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about reveal" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Designing experiences with clarity, motion, and purpose.</h2>
+        </div>
+        <p>
+          I’m a frontend developer with a passion for creating immersive user experiences that
+          feel both elegant and intuitive. My work combines strategy, visuals, and code to help
+          products stand out in a crowded digital world.
+        </p>
+      </section>
+
+      <section class="projects reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects that balance beauty with impact.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Neon Commerce</h3>
+            <p>A high-converting storefront with animated storytelling and premium product pages.</p>
+            <span>React • UI Design • Motion</span>
+          </article>
+          <article class="project-card">
+            <h3>Studio North</h3>
+            <p>A sleek agency website with immersive sections, responsive layouts, and fast UX.</p>
+            <span>Next.js • Branding • CMS</span>
+          </article>
+          <article class="project-card">
+            <h3>Pulse Dashboard</h3>
+            <p>An analytics platform crafted for clarity, speed, and a refined visual language.</p>
+            <span>TypeScript • Dashboard • Data Viz</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills reveal" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies I use to build exceptional experiences.</h2>
+        </div>
+        <div class="chip-list">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Next.js</span>
+          <span>Tailwind</span>
+          <span>Figma</span>
+          <span>Framer Motion</span>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s create something memorable together.</h2>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your name" />
+          <input type="email" placeholder="Your email" />
+          <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Your Name. Made with passion and a little bit of sparkle.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
